@@ -16,3 +16,4 @@ xcuserdata/
 # Local configuration
 .env
 .env.local
+.env.*.local
